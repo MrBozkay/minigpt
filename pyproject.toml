@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "minigpt"
+version = "0.1.0"
+description = "A minimal, educational GPT implementation built from scratch."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Mustafa", email = "mustafa@example.com"}
+]
+dependencies = [
+    "torch>=2.0.0",
+    "numpy",
+    "tqdm",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/mustafa/minigpt"
+"Bug Tracker" = "https://github.com/mustafa/minigpt/issues"
